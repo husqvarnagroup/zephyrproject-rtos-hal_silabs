@@ -1,0 +1,49 @@
+Silicon Labs SI32 HAL
+
+Origin:
+   Silicon Labs Precision32
+   https://www.silabs.com/developers/precision32-32-bit-microcontroller-development-suite
+
+Version:
+   v1.1.2
+
+Purpose:
+   Add support for Silican Labs sim3u1xx SoCs
+
+Description:
+   This code component is used to add Zephyr support for Silicon Labs sim3u1xx SoCs.
+   To speed up the development process it is based on the Silicon Labs HAL.
+
+   The following folders are imported:
+   si32Hal
+
+Dependencies:
+   This source code depends on headers and sources from Zephyr:
+   modules/hal/cmsis
+
+URL:
+   https://www.silabs.com/developers/precision32-32-bit-microcontroller-development-suite
+
+Maintained-by:
+   External
+
+License:
+   Silicon Laboratories End User License Agreement V10
+
+   The SDK contains an incompatible, proprietary license in `Documentation/Silabs_License_Agreement.txt`,
+   but all of the source code links to a newer, permissive license [0].
+   We have official, public confirmation [1], that the newer license applies.
+   I put a copy of the license behind that URL in this repository under si32/License_Agreement_v10.htm.
+
+References:
+   [0] http://developer.silabs.com/legal/version/v10/License_Agreement_v10.htm
+   [1] https://github.com/zephyrproject-rtos/zephyr/issues/55287#issuecomment-1546199849
+
+
+How to update
++++++++++++++
+
+  * Download precision32-development-environment-offline.exe
+  * run `./scripts/extract_hal /path/to/downloaded-file`
+  * The extracted HAL will be in `$CWD/tmp`, Copy the necessary directories
+
